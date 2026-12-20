@@ -4,6 +4,9 @@ on:
   schedule: # every 6 hours
     - cron: "0 */6 * * *"
   workflow_dispatch:
+  push: # also refresh whenever main changes (the bot's own commit does not re-trigger)
+    branches:
+      - main
 
 jobs:
   update:
