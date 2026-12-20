@@ -1,31 +1,47 @@
-name: Generate snake animation
+name: Generate profile animations
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
-
+  schedule: # every 12 hours (at minute 0)
+    - cron: "0 */12 * * *"
   workflow_dispatch:
-
   push:
     branches:
-    - main
+      - main
 
+# All images are built in ONE job and published together,
+# so the snake, pacman and 3D graph never overwrite each other.
 jobs:
   generate:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
 
     steps:
-      - name: generate snake.svg
+      - name: Generate snake (light, dark)
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: Sanjeewa-Liyanage
-          outputs: dist/snake.svg?palette=github-dark
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
 
+      - name: Generate pacman (light, dark)
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: "pacman"
 
-      - name: push snake.svg to the output branch
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Collect 3D graph into dist
+        run: cp profile-3d-contrib/*.svg dist/
+
+      - name: Push all SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
