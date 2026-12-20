@@ -247,6 +247,11 @@ mindmap
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#3](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/3) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+2. 💪 Opened PR [#3](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/3) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+3. 🎉 Merged PR [#2](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/2) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+4. 💪 Opened PR [#2](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/2) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+5. 🎉 Merged PR [#62](https://github.com/Sancore-Systems-Pvt-Ltd/Sancore-POS/pull/62) in [Sancore-Systems-Pvt-Ltd/Sancore-POS](https://github.com/Sancore-Systems-Pvt-Ltd/Sancore-POS)
 <!--END_SECTION:activity-->
 
 <!-- ============================== SNAKE ============================== -->
