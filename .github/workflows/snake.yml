@@ -1,23 +1,65 @@
-name: Generate profile animations
+name: Generate profile cards and animations
 
 on:
-  schedule: # every 12 hours (at minute 0)
-    - cron: "0 */12 * * *"
+  # Every 6 hours, at an off-peak minute: GitHub delays or drops scheduled
+  # runs that start at minute 0, when load is highest.
+  schedule:
+    - cron: "37 */6 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
 
-# All images are built in ONE job and published together,
-# so the snake, pacman and 3D graph never overwrite each other.
+# All images are built in ONE job and published together to the `output`
+# branch, so the stats cards, snake, pacman and 3D graph never overwrite each other.
 jobs:
   generate:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
+
+    env:
+      # Optional: add a personal access token (scopes: read:user, repo) as the
+      # STATS_TOKEN secret to include private contributions. Falls back to GITHUB_TOKEN.
+      STATS_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
     steps:
+      # ---------- Stats cards (generated here instead of the public instance,
+      # which caches them for 2-6 days) ----------
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12
+          path: dist/stats.svg
+          token: ${{ env.STATS_TOKEN }}
+
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=12
+          path: dist/stats-dark.svg
+          token: ${{ env.STATS_TOKEN }}
+
+      - name: Top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&border_radius=12
+          path: dist/top-langs.svg
+          token: ${{ env.STATS_TOKEN }}
+
+      - name: Top languages card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12
+          path: dist/top-langs-dark.svg
+          token: ${{ env.STATS_TOKEN }}
+
+      # ---------- Contribution animations ----------
       - name: Generate snake (light, dark)
         uses: Platane/snk/svg-only@v3
         with:

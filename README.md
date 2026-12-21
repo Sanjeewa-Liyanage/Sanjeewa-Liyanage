@@ -211,12 +211,12 @@ mindmap
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Sanjeewa-Liyanage&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=12" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sanjeewa-Liyanage&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=12" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/output/stats-dark.svg" />
+    <img height="170" src="https://raw.githubusercontent.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/output/stats.svg" alt="GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjeewa-Liyanage&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjeewa-Liyanage&layout=compact&langs_count=8&hide_border=true&border_radius=12" alt="Top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/output/top-langs-dark.svg" />
+    <img height="170" src="https://raw.githubusercontent.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/output/top-langs.svg" alt="Top languages" />
   </picture>
 </p>
 
