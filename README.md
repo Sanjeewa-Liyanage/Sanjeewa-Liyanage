@@ -247,11 +247,11 @@ mindmap
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/3) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-2. 💪 Opened PR [#3](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/3) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-3. 🎉 Merged PR [#2](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/2) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-4. 💪 Opened PR [#2](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/2) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-5. 🎉 Merged PR [#62](https://github.com/Sancore-Systems-Pvt-Ltd/Sancore-POS/pull/62) in [Sancore-Systems-Pvt-Ltd/Sancore-POS](https://github.com/Sancore-Systems-Pvt-Ltd/Sancore-POS)
+1. ℹ️ Assigned issue [#6](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api/issues/6) in [Sanjeewa-Liyanage/student-club-and-event-mgr-api](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api)
+2. ℹ️ Assigned issue [#5](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api/issues/5) in [Sanjeewa-Liyanage/student-club-and-event-mgr-api](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api)
+3. ℹ️ Assigned issue [#4](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api/issues/4) in [Sanjeewa-Liyanage/student-club-and-event-mgr-api](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api)
+4. ℹ️ Assigned issue [#3](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api/issues/3) in [Sanjeewa-Liyanage/student-club-and-event-mgr-api](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api)
+5. ℹ️ Assigned issue [#4](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-client/issues/4) in [Sanjeewa-Liyanage/student-club-and-event-mgr-client](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-client)
 <!--END_SECTION:activity-->
 
 <!-- ============================== SNAKE ============================== -->
