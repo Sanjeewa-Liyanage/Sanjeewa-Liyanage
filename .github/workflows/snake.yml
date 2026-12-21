@@ -59,6 +59,16 @@ jobs:
           path: dist/top-langs-dark.svg
           token: ${{ env.STATS_TOKEN }}
 
+      # The streak service sends a 24-hour cache header, so GitHub's image proxy
+      # keeps showing a day-old copy. Saving it here lets it refresh with the rest.
+      - name: Streak card (light, dark)
+        run: |
+          mkdir -p dist
+          q="user=${{ github.repository_owner }}&hide_border=true&card_width=720&border_radius=12&fire=FF8C00&ring=FF8C00&currStreakLabel=FF8C00"
+          curl -fsSL --retry 3 "https://streak-stats.demolab.com/?$q" -o dist/streak.svg
+          curl -fsSL --retry 3 "https://streak-stats.demolab.com/?$q&theme=tokyonight" -o dist/streak-dark.svg
+          grep -q "<svg" dist/streak.svg && grep -q "<svg" dist/streak-dark.svg
+
       # ---------- Contribution animations ----------
       - name: Generate snake (light, dark)
         uses: Platane/snk/svg-only@v3
