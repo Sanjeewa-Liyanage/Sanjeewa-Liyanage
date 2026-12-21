@@ -200,8 +200,8 @@ mindmap
 <p align="center">
   <a href="https://github.com/Sanjeewa-Liyanage">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Sanjeewa-Liyanage&theme=tokyonight&hide_border=true&card_width=720&border_radius=12&fire=FF8C00&ring=FF8C00&currStreakLabel=FF8C00" />
-      <img src="https://streak-stats.demolab.com/?user=Sanjeewa-Liyanage&hide_border=true&card_width=720&border_radius=12&fire=FF8C00&ring=FF8C00&currStreakLabel=FF8C00" alt="Total contributions, current streak and longest streak" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/output/streak-dark.svg" />
+      <img src="https://raw.githubusercontent.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/output/streak.svg" alt="Total contributions, current streak and longest streak" />
     </picture>
   </a>
 </p>
