@@ -248,11 +248,11 @@ mindmap
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/5) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-2. 💪 Opened PR [#5](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/5) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-3. 🎉 Merged PR [#4](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/4) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-4. 💪 Opened PR [#4](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/4) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-5. ℹ️ Assigned issue [#6](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api/issues/6) in [Sanjeewa-Liyanage/student-club-and-event-mgr-api](https://github.com/Sanjeewa-Liyanage/student-club-and-event-mgr-api)
+1. 🎉 Merged PR [#6](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/6) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+2. 💪 Opened PR [#6](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/6) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+3. 🎉 Merged PR [#5](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/5) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+4. 💪 Opened PR [#5](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/5) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+5. 🎉 Merged PR [#4](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/4) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
 <!--END_SECTION:activity-->
 
 <!-- ============================== SNAKE ============================== -->
