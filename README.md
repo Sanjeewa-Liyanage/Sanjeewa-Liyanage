@@ -70,7 +70,7 @@ I enjoy **exploring new places and capturing the moments** in my free time! 📸
 <summary><b>⚙️ Backend</b></summary>
 <br>
 <p align="left">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,dotnet&perline=10" alt="Backend" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring,dotnet&perline=10" alt="Backend" /></a>
 </p>
 </details>
 
@@ -132,6 +132,7 @@ mindmap
       Node.js
       Express
       NestJS
+      Spring Boot
       .NET
     Data & Cloud
       MongoDB
