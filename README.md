@@ -248,11 +248,11 @@ mindmap
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/6) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-2. 💪 Opened PR [#6](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/6) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-3. 🎉 Merged PR [#5](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/5) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-4. 💪 Opened PR [#5](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/5) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
-5. 🎉 Merged PR [#4](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/4) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+1. 🎉 Merged PR [#1](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/1) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
+2. 💪 Opened PR [#1](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/1) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
+3. 🎉 Merged PR [#6](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/6) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+4. 💪 Opened PR [#6](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/6) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
+5. 🎉 Merged PR [#5](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage/pull/5) in [Sanjeewa-Liyanage/Sanjeewa-Liyanage](https://github.com/Sanjeewa-Liyanage/Sanjeewa-Liyanage)
 <!--END_SECTION:activity-->
 
 <!-- ============================== SNAKE ============================== -->
