@@ -248,11 +248,11 @@ mindmap
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/3) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
-2. 💪 Opened PR [#3](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/3) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
-3. 🎉 Merged PR [#2](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/2) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
-4. 💪 Opened PR [#2](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/2) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
-5. 🎉 Merged PR [#1](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/1) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
+1. 🎉 Merged PR [#63](https://github.com/Sancore-Systems-Pvt-Ltd/Sancore-POS/pull/63) in [Sancore-Systems-Pvt-Ltd/Sancore-POS](https://github.com/Sancore-Systems-Pvt-Ltd/Sancore-POS)
+2. 💪 Opened PR [#63](https://github.com/Sancore-Systems-Pvt-Ltd/Sancore-POS/pull/63) in [Sancore-Systems-Pvt-Ltd/Sancore-POS](https://github.com/Sancore-Systems-Pvt-Ltd/Sancore-POS)
+3. 🎉 Merged PR [#3](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/3) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
+4. 💪 Opened PR [#3](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/3) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
+5. 🎉 Merged PR [#2](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio/pull/2) in [Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio](https://github.com/Sanjeewa-Liyanage/Sanjeewa_Liyanage_portfolio)
 <!--END_SECTION:activity-->
 
 <!-- ============================== SNAKE ============================== -->
